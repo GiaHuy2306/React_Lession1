@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>ES6</title>
+</head>
+<body>
+  <script>
+      function insertArrayAtPostion(arr1, arr2) {
+        if (!Array.isArray(arr1) || !Array.isArray(arr2)) {
+            console.log("Khong phai mang");
+            return;
+        }
+
+        const result = [
+            ...arr1.slice(0, arr1.length),
+            ...arr2,
+        ];
+
+        result.sort((a, b) => a - b);
+
+        console.log(result);
+        return result;
+      }  
+
+      insertArrayAtPostion([7, 2, 3, 1, 8], [6, 5, 4]);
+  </script>
+</body>
+</html>

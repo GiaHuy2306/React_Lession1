@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Check</title>
+</head>
+<body>
+  <script>
+        function checkParity (a) {
+            if(isNaN(a)) {
+                console.log(`${a} khong phai so`);
+                return;
+            }else {
+                if(a % 2 == 0) {
+                    console.log(`${a} la so chan`);
+                }else {
+                    console.log(`${a} la so le`);
+                }
+            }
+        }
+        checkParity(10);
+  </script>
+</body>
+</html>

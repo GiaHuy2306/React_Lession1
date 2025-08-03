@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Demo Destructuring</title>
+  </head>
+  <body>
+    <script>
+      function createUser(name, age = 18, role = "user") {
+        return{
+            name,
+            age,
+            role
+        };
+      }
+      console.log(createUser("Nguyen Van A"));
+      console.log(createUser("Nguyen Van B", 20, "Admin"));
+
+    </script>
+  </body>
+</html>
